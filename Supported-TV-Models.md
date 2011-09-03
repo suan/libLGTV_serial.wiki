@@ -1,1 +1,63 @@
-Coming soon...
+<table>
+  <tr>
+    <th>LC series</th>
+    <th>PC series</th>
+<th>LV series</th>
+<th>LK series</th>
+<th>PW series</th>
+  <tr>
+    <td>
+      32LC7D<br/>
+      32LC7DC<br/>
+      37LC7D<br/>
+      42LC7D<br/>
+    </td>
+    <td>
+      42PC5D<br/>
+      42PC5DC<br/>
+      50PC5D<br/>
+      50PC5DC<br/>
+    </td>
+    <td>
+      19LV2500<br/>
+22LV2500<br/>
+26LV2500<br/>
+32LV2500<br/>
+19LV2520<br/>
+22LV2520<br/>
+26LV2520<br/>
+32LV3500<br/>
+37LV3500<br/>
+42LV3500<br/>
+47LV3500<br/>
+55LV3500<br/>
+32LV3520<br/>
+42LV3520<br/>
+</td>
+<td>
+26LK330<br/>
+32LK330<br/>
+32LK430<br/>
+42LK430<br/>
+32LK450<br/>
+37LK450<br/>
+42LK450<br/>
+47LK450<br/>
+42LK520<br/>
+47LK520<br/>
+55LK520<br/>
+</td>
+<td>
+42PW340<br/>
+50PW340<br/>
+42PW350<br/>
+50PW350<br/>
+50PZ200<br/>
+60PZ200<br/>
+42PW350U<br/>
+50PW350U<br/>
+42PW350R<br/>
+50PW350R<br/>
+</td>
+  </tr>
+</table>
