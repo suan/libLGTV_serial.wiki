@@ -5,6 +5,7 @@
 <th>LV series</th>
 <th>LK series</th>
 <th>PW series</th>
+<th>LE series</th>
   <tr>
     <td>
       32LC7D<br/>
@@ -58,6 +59,24 @@
 50PW350U<br/>
 42PW350R<br/>
 50PW350R<br/>
+</td>
+<td>
+19LE5300<br/>
+22LE5300<br/>
+26LE5300<br/>
+22LE5500<br/>
+26LE5500<br/>
+32LE5300<br/>
+37LE5300<br/>
+42LE5300<br/>
+47LE5300<br/>
+55LE5300<br/>
+42LE7300<br/>
+47LE7300<br/>
+55LE7300<br/>
+42LE530C<br/>
+47LE530C<br/>
+55LE530C<br/>
 </td>
   </tr>
 </table>
