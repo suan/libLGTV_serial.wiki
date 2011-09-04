@@ -79,4 +79,63 @@
 55LE530C<br/>
 </td>
   </tr>
+<tr>
+    <th>LD series</th>
+<th>LH series</th>
+<th>LF series</th>
+<th>LU series</th>
+<th>CL series</th>
+</tr>
+  <tr>
+    <td>
+32LD420<br/>
+42LD420<br/>
+47LD420<br/>
+32LD450<br/>
+37LD450<br/>
+42LD450<br/>
+47LD450<br/>
+37LD450C<br/>
+42LD450C<br/>
+47LD450C<br/>
+32LD520<br/>
+42LD520<br/>
+47LD520<br/>
+55LD520<br/>
+55LD520C<br/>
+42LD630<br/>
+47LD630<br/>
+55LD630<br/>
+</td>
+<td>
+19LH20<br/>
+22LH20<br/>
+26LH20<br/>
+32LH20<br/>
+37LH20<br/>
+42LH20<br/>
+22LH200C<br/>
+32LH30<br/>
+37LH30<br/>
+42LH30<br/>
+47LH30<br/>
+</td>
+<td>
+32LF11<br/>
+37LF11<br/>
+42LF11<br/>
+47LF1<br/>
+47LF21<br/>
+</td>
+<td>
+19LU55<br/>
+22LU55<br/>
+26LU55<br/>
+</td>
+<td>
+32CL10<br/>
+32CL20<br/>
+42CL11<br/>
+</td>
+</tr>
 </table>
