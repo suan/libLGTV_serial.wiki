@@ -6,6 +6,7 @@
 <th>LK series</th>
 <th>PW series</th>
 <th>LE series</th>
+<th>PZ series</th>
   <tr>
     <td>
       32LC7D<br/>
@@ -34,6 +35,16 @@
 55LV3500<br/>
 32LV3520<br/>
 42LV3520<br/>
+42LV3700<br/>
+47LV3700<br/>
+55LV3700<br/>
+42LV5400<br/>
+47LV5400<br/>
+55LV5400<br/>
+42LV5500<br/>
+47LV5500<br/>
+55LV5500<br/>
+55LV9500<br/>
 </td>
 <td>
 26LK330<br/>
@@ -47,6 +58,11 @@
 42LK520<br/>
 47LK520<br/>
 55LK520<br/>
+42LK530<br/>
+47LK530<br/>
+55LK530<br/>
+42LK550<br/>
+47LK550<br/>
 </td>
 <td>
 42PW340<br/>
@@ -78,6 +94,14 @@
 47LE530C<br/>
 55LE530C<br/>
 </td>
+<td>
+50PZ750<br/>
+60PZ750<br/>
+50PZ950<br/>
+60PZ950<br/>
+50PZ950U<br/>
+60PZ950U<br/>
+</td>
   </tr>
 <tr>
     <th>LD series</th>
@@ -85,6 +109,7 @@
 <th>LF series</th>
 <th>LU series</th>
 <th>CL series</th>
+<th>LW series</th>
 </tr>
   <tr>
     <td>
@@ -136,6 +161,20 @@
 32CL10<br/>
 32CL20<br/>
 42CL11<br/>
+</td>
+<td>
+42LW5600<br/>
+47LW5600<br/>
+55LW5600<br/>
+32LW5700<br/>
+42LW5700<br/>
+47LW5700<br/>
+55LW5700<br/>
+47LW6500<br/>
+55LW6500<br/>
+65LW6500<br/>
+47LW9800<br/>
+55LW9800<br/>
 </td>
 </tr>
 </table>
