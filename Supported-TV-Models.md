@@ -110,6 +110,7 @@
 <th>LU series</th>
 <th>CL series</th>
 <th>LW series</th>
+<th>M series</th>
 </tr>
   <tr>
     <td>
@@ -175,6 +176,17 @@
 65LW6500<br/>
 47LW9800<br/>
 55LW9800<br/>
+</td>
+<td>
+M3201C<br/>
+M3201C-BA<br/>
+M3701C<br/>
+M3701C-BA<br/>
+M4201C<br/>
+M3202C<br/>
+M3202C-BA<br/>
+M3702C<br/>
+M3702C-BH<br/>
 </td>
 </tr>
 </table>
