@@ -7,6 +7,7 @@
 <th>PW series</th>
 <th>LE series</th>
 <th>PZ series</th>
+<th>PJ series</th>
   <tr>
     <td>
       32LC7D<br/>
@@ -102,15 +103,28 @@
 50PZ950U<br/>
 60PZ950U<br/>
 </td>
+<td>
+42PJ250<br/>
+50PJ250<br/>
+42PJ340<br/>
+50PJ340<br/>
+42PJ350<br/>
+50PJ350<br/>
+42PJ550<br/>
+50PJ550<br/>
+42PJ350C<br/>
+50PJ350C<br/>
+</td>
   </tr>
 <tr>
-    <th>LD series</th>
+<th>LD series</th>
 <th>LH series</th>
 <th>LF series</th>
 <th>LU series</th>
 <th>CL series</th>
 <th>LW series</th>
 <th>M series</th>
+<th>PK series</th>
 </tr>
   <tr>
     <td>
@@ -187,6 +201,20 @@ M3202C<br/>
 M3202C-BA<br/>
 M3702C<br/>
 M3702C-BH<br/>
+</td>
+<td>
+50PK250<br/>
+60PK250<br/>
+60PK280<br/>
+60PK290<br/>
+50PK350<br/>
+50PK340<br/>
+50PK540<br/>
+60PK540<br/>
+50PK550<br/>
+60PK550<br/>
+50PK550C<br/>
+60PK550C<br/>
 </td>
 </tr>
 </table>
